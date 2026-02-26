@@ -1,0 +1,18 @@
+# Virtual environments
+.venv/
+.venv312/
+venv/
+env/
+
+# PyCharm
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Results folder
+results/
+
+# Security
+host_key
